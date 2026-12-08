@@ -1,0 +1,39 @@
+# Isolated Codex home (CODEX_HOME) for the codex-delegate Claude Code plugin.
+# Separate from the desktop app's ~/.codex: no plugins, MCP, hooks, sub-agents,
+# browser, computer use, or web search. Read-only by default, never prompts.
+
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+approval_policy = "never"
+sandbox_mode = "read-only"
+# No web search by default: project text must not end up in search queries.
+web_search = "disabled"
+
+[windows]
+sandbox = "elevated"
+
+# No sub-agents: subagent tools off, plus thread limits as a second guard.
+# multi_agent_v2 must stay disabled for agents.enabled to apply.
+[agents]
+enabled = false
+max_threads = 1
+max_depth = 0
+
+[features]
+multi_agent_v2 = { enabled = false, max_concurrent_threads_per_session = 1 }
+plugins = false
+remote_plugin = false
+plugin_sharing = false
+apps = false
+hooks = false
+memories = false
+goals = false
+computer_use = false
+browser_use = false
+browser_use_external = false
+in_app_browser = false
+image_generation = false
+skill_search = false
+skill_mcp_dependency_install = false
+tool_suggest = false
+unbounded_connection_retries = false

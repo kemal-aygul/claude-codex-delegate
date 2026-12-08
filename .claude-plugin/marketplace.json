@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "codex-delegate",
+  "description": "Delegate bounded tasks from Claude Code to OpenAI GPT models through the official Codex CLI bundled with the Windows Codex desktop app.",
+  "owner": {
+    "name": "codex-delegate contributors"
+  },
+  "plugins": [
+    {
+      "name": "codex-delegate",
+      "description": "PowerShell bridge, subagents, skill, and setup/check commands for delegating tasks from Claude Code to OpenAI GPT models through the official bundled Codex CLI on Windows.",
+      "source": "./plugins/codex-delegate",
+      "category": "development"
+    }
+  ]
+}

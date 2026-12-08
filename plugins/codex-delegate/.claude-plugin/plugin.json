@@ -1,0 +1,7 @@
+{
+  "name": "codex-delegate",
+  "version": "0.1.0",
+  "description": "Delegate bounded tasks from Claude Code to OpenAI GPT models through the official Codex CLI bundled with the Windows Codex desktop app.",
+  "license": "MIT",
+  "keywords": ["codex", "openai", "gpt", "subagent", "delegation", "windows"]
+}

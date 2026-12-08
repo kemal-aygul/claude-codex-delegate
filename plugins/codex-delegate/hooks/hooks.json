@@ -1,0 +1,17 @@
+{
+  "description": "Tell Claude at session start when codex-delegate prerequisites need attention.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/scripts/codex-prereqs.ps1\" -Quick",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
